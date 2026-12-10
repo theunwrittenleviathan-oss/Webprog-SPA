@@ -1,0 +1,12 @@
+/* Danly Dela Cruz - danlydelacruz@gmail.com */
+@import "tailwindcss";
+
+/* colors and fonts picked to match my portfolio cover */
+@theme {
+  --color-parchment: #e9d9bc;
+  --color-cream: #f6f0e0;
+  --color-ink: #5e4630;
+  --color-tan: #bfa58a;
+  --font-title: "Fredoka", sans-serif;
+  --font-body: "EB Garamond", serif;
+}
