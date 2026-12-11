@@ -1,10 +1,34 @@
-// Danly Dela Cruz - danlydelacruz@gmail.com
-import Hero from './components/Hero.jsx'
+// Danly Dela Cruz, danlydelacruz@gmail.com
+import useTheme from './hooks/useTheme'
+import SkyBackground from './components/SkyBackground'
+import Navbar from './components/Navbar'
+import Hero from './components/Hero'
+import About from './components/About'
+import Contact from './components/Contact'
+import Footer from './components/Footer'
+import Section from './components/Section'
+import { navLinks } from './data/site'
+
+// Sections still waiting for their entries (empty shells)
+const pending = ['projects', 'timeline', 'hobbies']
 
 export default function App() {
+  const { theme, toggle } = useTheme()
   return (
-    <main className="min-h-screen bg-parchment font-body text-ink">
-      <Hero name="Danly Dela Cruz" course="2026 WebProg" />
-    </main>
+    <div className="relative isolate min-h-screen font-mono text-slate-900 dark:text-slate-100">
+      <SkyBackground theme={theme} />
+      <Navbar theme={theme} onToggleTheme={toggle} />
+      <main>
+        <Hero />
+        <About />
+        {navLinks
+          .filter(({ id }) => pending.includes(id))
+          .map(({ id, label }) => (
+            <Section key={id} id={id} title={label} />
+          ))}
+        <Contact />
+      </main>
+      <Footer />
+    </div>
   )
 }
