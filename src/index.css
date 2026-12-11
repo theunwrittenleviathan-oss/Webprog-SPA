@@ -1,12 +1,28 @@
-/* Danly Dela Cruz - danlydelacruz@gmail.com */
+/* Danly Dela Cruz, danlydelacruz@gmail.com */
 @import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
 
-/* colors and fonts picked to match my portfolio cover */
 @theme {
-  --color-parchment: #e9d9bc;
-  --color-cream: #f6f0e0;
-  --color-ink: #5e4630;
-  --color-tan: #bfa58a;
-  --font-title: "Fredoka", sans-serif;
-  --font-body: "EB Garamond", serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+  --animate-drift: drift 80s linear infinite;
+  --animate-spin-slow: spin 120s linear infinite;
+  --animate-blink: blink 1s steps(1) infinite;
+  @keyframes drift { from { transform: translateX(-30vw); } to { transform: translateX(110vw); } }
+  @keyframes blink { 50% { opacity: 0; } }
 }
+
+html { scroll-behavior: smooth; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+
+/* Hobby cards: fixed fan slots (-1, 0, 1); the active card straightens and comes forward */
+.hobby-card {
+  --step: 2.75rem;
+  transform-origin: 50% 100%;
+  transform: translateX(calc(-50% + var(--slot) * var(--step))) rotate(calc(var(--slot) * 8deg));
+  transition: transform 0.3s ease;
+}
+.hobby-card[data-active="true"] {
+  transform: translateX(calc(-50% + var(--slot) * var(--step))) translateY(-0.75rem) scale(1.04);
+}
+@media (min-width: 40rem) { .hobby-card { --step: 5.5rem; } }
+@media (prefers-reduced-motion: reduce) { .hobby-card { transition: none; } }
