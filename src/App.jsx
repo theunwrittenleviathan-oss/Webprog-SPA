@@ -3,8 +3,11 @@ import useTheme from './hooks/useTheme'
 import SkyBackground from './components/SkyBackground'
 import Navbar from './components/Navbar'
 import Hero from './components/Hero'
-import Section from './components/Section'
-import { navLinks } from './data/site'
+import About from './components/About'
+import Projects from './components/Projects'
+import Hobbies from './components/Hobbies'
+import Contact from './components/Contact'
+import Footer from './components/Footer'
 
 export default function App() {
   const { theme, toggle } = useTheme()
@@ -14,13 +17,12 @@ export default function App() {
       <Navbar theme={theme} onToggleTheme={toggle} />
       <main>
         <Hero />
-        {/* Empty shells for now; filled in the next stages */}
-        {navLinks
-          .filter(({ id }) => id !== 'home')
-          .map(({ id, label }) => (
-            <Section key={id} id={id} title={label} />
-          ))}
+        <About />
+        <Projects />
+        <Hobbies />
+        <Contact />
       </main>
+      <Footer />
     </div>
   )
 }
