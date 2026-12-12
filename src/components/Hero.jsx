@@ -1,6 +1,5 @@
 // Danly Dela Cruz, danlydelacruz@gmail.com
 import { useEffect, useState } from 'react'
-import CelestialBody from './CelestialBody'
 import { profile, skills } from '../data/site'
 
 function useTypewriter(text, speed = 90) {
@@ -29,9 +28,8 @@ export default function Hero() {
   const [photoOk, setPhotoOk] = useState(true)
 
   return (
-    <section id="home" className="relative mx-auto flex min-h-[calc(100svh-3.5rem)] max-w-6xl flex-col justify-center gap-8 px-5 py-16">
-      <CelestialBody />
-      <h1 className="mb-10 text-3xl font-extrabold leading-tight sm:mb-20 sm:text-5xl lg:text-6xl">
+    <section id="home" className="mx-auto flex min-h-[calc(100svh-3.5rem)] max-w-6xl flex-col justify-center gap-8 px-5 py-16">
+      <h1 className="mb-6 text-3xl font-extrabold leading-tight sm:mb-12 sm:text-5xl lg:text-6xl">
         Hi, I'm <span className="text-teal-700 dark:text-teal-300">{profile.firstName}</span>
         <br />
         <span className="relative inline-block">

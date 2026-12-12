@@ -4,14 +4,13 @@ import SkyBackground from './components/SkyBackground'
 import Navbar from './components/Navbar'
 import Hero from './components/Hero'
 import About from './components/About'
-import Hobbies from './components/Hobbies'
 import Contact from './components/Contact'
 import Footer from './components/Footer'
 import Section from './components/Section'
 import { navLinks } from './data/site'
 
 // Sections still waiting for their entries (empty shells)
-const pending = ['projects', 'timeline']
+const pending = ['projects', 'timeline', 'hobbies']
 
 export default function App() {
   const { theme, toggle } = useTheme()
@@ -27,7 +26,6 @@ export default function App() {
           .map(({ id, label }) => (
             <Section key={id} id={id} title={label} />
           ))}
-        <Hobbies />
         <Contact />
       </main>
       <Footer />
