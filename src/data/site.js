@@ -35,7 +35,12 @@ export const skills = [
 // Empty placeholders: entries will be added later
 export const projects = []
 export const timeline = []
-export const hobbies = []
+// Titles are taken from the images; add a short description to any entry to show it on the card
+export const hobbies = [
+  { id: 'writing', title: 'Writing', description: '', image: 'images/hobbies/writing.jpg', alt: 'Sketch of a hand writing on paper with a pen' },
+  { id: 'gaming', title: 'Gaming', description: '', image: 'images/hobbies/gaming.jpg', alt: 'Sketch of a handheld game console' },
+  { id: 'working-out', title: 'Working Out', description: '', image: 'images/hobbies/working-out.jpg', alt: 'Sketch of people exercising with dumbbells' },
+]
 
 export const about =
   'I am Danly C. Dela Cruz from Asia Pacific College and I work smart, not hard. I aspire to be a competent Cloud expert and I am becoming more proficient with many programming languages and I have experiences in making multiple apps as projects. Additionally, I am a good in making connections and in creative projects as I am in Human Relations for my Org and was taught Visual Graphic Design in High School'
