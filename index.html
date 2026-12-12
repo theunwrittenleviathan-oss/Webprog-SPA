@@ -9,7 +9,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600;800&display=swap" rel="stylesheet" />
     <script>
-      // Apply saved theme before first paint (default: dark) to avoid a flash
+      // It makes it so that it starts with night mode or dark mode so you dont get flashed
       try { if (localStorage.getItem('theme') !== 'light') document.documentElement.classList.add('dark') }
       catch (e) { document.documentElement.classList.add('dark') }
     </script>

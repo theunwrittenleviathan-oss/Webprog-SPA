@@ -31,8 +31,9 @@ export const skills = [
   { name: 'Networking', Icon: FaNetworkWired },
 ]
 
-// Empty placeholders: entries will be added later
-// category: used by the filter chips; live: add a URL later to show a "Live site" button
+// Empty placeholders (Mayroon na)
+// Note Dan: IT IS used by the filter chips; live: 
+// Another note for you: add a URL later to show a "Live site" button
 export const projects = [
   {
     id: 'flutter-by-danly',
@@ -77,7 +78,8 @@ export const projects = [
     live: '',
   },
 ]
-// Titles are taken from the images; add a short description to any entry to show it on the card
+// Titles are taken from the images
+// Gawa ako short description sa cards
 export const hobbies = [
   { id: 'writing', title: 'Writing', description: 'I write sometimes when I get inspired after reading a manhwa or a novel or something similar and want to express these cool ideas I have in my head.', image: 'images/hobbies/writing.jpg', alt: 'Sketch of a hand writing on paper with a pen' },
   { id: 'gaming', title: 'Gaming', description: 'Rather basic but Games are so much fun even simple ones like puzzle games, I always enjoy them. Sometimes I edit and make mods and sometimes I play all day with fighting games.', image: 'images/hobbies/gaming.jpg', alt: 'Sketch of a handheld game console' },
