@@ -22,7 +22,7 @@ html { scroll-behavior: smooth; }
     translateY(calc(var(--slot) * var(--slot) * 0.5rem)) rotate(calc(var(--slot) * 7deg));
   transition: transform 0.3s ease;
 }
-.hobby-card > button {
+.hobby-card > article {
   box-shadow: 0 10px 30px rgb(0 0 0 / 0.4);
   transition: box-shadow 0.3s ease;
 }
@@ -31,7 +31,7 @@ html { scroll-behavior: smooth; }
 }
 .hobby-card[data-active="true"] > button { box-shadow: 0 15px 40px rgb(45 212 191 / 0.5); }
 @media (min-width: 40rem) { .hobby-card { --step: 11rem; } }
-@media (prefers-reduced-motion: reduce) { .hobby-card, .hobby-card > button { transition: none; } }
+@media (prefers-reduced-motion: reduce) { .hobby-card, .hobby-card > article { transition: none; } }
 
 /* Project cards: slots follow the filtered list; --step-m / --step-d are set from JS and shrink as more cards show */
 .project-card {
