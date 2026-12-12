@@ -6,11 +6,11 @@ const craters = [
   { id: 'b', cx: 116, cy: 112, r: 12 },
   { id: 'c', cx: 104, cy: 76, r: 5 },
 ]
-const size = 'h-40 w-40 sm:h-56 sm:w-56'
+const size = 'h-44 w-44 sm:h-72 sm:w-72 lg:h-96 lg:w-96'
 
 export default function CelestialBody() {
   return (
-    <div className="absolute right-[5%] top-[10%]">
+    <div aria-hidden="true" className="pointer-events-none absolute right-2 top-1/2 -z-10 -translate-y-1/2 opacity-50 sm:right-10 sm:opacity-100">
       <svg viewBox="0 0 200 200" className={`${size} dark:hidden`}>
         <defs>
           <radialGradient id="sunGlow">

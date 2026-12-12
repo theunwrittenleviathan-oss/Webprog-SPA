@@ -3,8 +3,16 @@ import useTheme from './hooks/useTheme'
 import SkyBackground from './components/SkyBackground'
 import Navbar from './components/Navbar'
 import Hero from './components/Hero'
+import About from './components/About'
+import Projects from './components/Projects'
+import Hobbies from './components/Hobbies'
+import Contact from './components/Contact'
+import Footer from './components/Footer'
 import Section from './components/Section'
 import { navLinks } from './data/site'
+
+// Sections still waiting for their entries (empty shells)
+const pending = ['timeline']
 
 export default function App() {
   const { theme, toggle } = useTheme()
@@ -14,13 +22,17 @@ export default function App() {
       <Navbar theme={theme} onToggleTheme={toggle} />
       <main>
         <Hero />
-        {/* Empty shells for now; filled in the next stages */}
+        <About />
+        <Projects />
         {navLinks
-          .filter(({ id }) => id !== 'home')
+          .filter(({ id }) => pending.includes(id))
           .map(({ id, label }) => (
             <Section key={id} id={id} title={label} />
           ))}
+        <Hobbies />
+        <Contact />
       </main>
+      <Footer />
     </div>
   )
 }
