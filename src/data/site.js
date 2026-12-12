@@ -5,7 +5,7 @@ import { SiArduino, SiCplusplus, SiMysql } from 'react-icons/si'
 
 export const profile = {
   name: 'Danly Dela Cruz',
-  firstName: 'Danly',
+  firstName: 'Dan',
   role: 'BSIT Student at APC',
   email: 'dcdelacruz@student.apc.edu.ph',
   github: 'https://github.com/theunwrittenleviathan-oss',
@@ -38,7 +38,7 @@ export const timeline = []
 export const hobbies = []
 
 export const about =
-  'I am Danly C. Dela Cruz from Asia Pacific College and I work smart, not hard. I aspire to be a competent Cloud expert and proficient with many programming languages and experienced in making apps. Additionally, I am a good in making connections and in creative projects as I am in Human Relations for my Org and was taught Visual Graphic Design in High School'
+  'I am Danly C. Dela Cruz from Asia Pacific College and I work smart, not hard. I aspire to be a competent Cloud expert and I am becoming more proficient with many programming languages and I have experiences in making multiple apps as projects. Additionally, I am a good in making connections and in creative projects as I am in Human Relations for my Org and was taught Visual Graphic Design in High School'
 
 export const contactLinks = [
   { id: 'github', label: 'GitHub', text: 'theunwrittenleviathan-oss', href: profile.github, Icon: FaGithub },
