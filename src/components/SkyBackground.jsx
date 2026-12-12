@@ -1,5 +1,6 @@
 // Danly Dela Cruz, danlydelacruz@gmail.com
 import Starfield from './Starfield'
+import CelestialBody from './CelestialBody'
 
 const clouds = [
   { id: 'c1', top: '14%', width: 'w-40', duration: '70s', delay: '-10s' },
@@ -29,6 +30,7 @@ export default function SkyBackground({ theme }) {
       className="fixed inset-0 -z-10 overflow-hidden bg-linear-to-b from-sky-400 via-sky-200 to-sky-50 dark:from-[#050914] dark:via-[#0a1428] dark:to-[#0c1a33]"
     >
       <Starfield active={theme === 'dark'} />
+      <CelestialBody />
       <div className="dark:hidden">
         {clouds.map(({ id, ...cloud }) => (
           <Cloud key={id} {...cloud} />
